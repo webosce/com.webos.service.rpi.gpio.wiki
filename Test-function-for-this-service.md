@@ -3,6 +3,7 @@ Welcome to the com.webos.service.rpi.gpio wiki!
 For the test of this service with LED
 
 on your terminal write down like bellow
+
     luna-send -n 1 -f luna://com.webos.service.rpi.gpio/gpio '{ "pinNum" : number }'
     i.e) { "pinNum" : 19 }
 
