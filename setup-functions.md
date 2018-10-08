@@ -1,5 +1,7 @@
 This page references setup functions
 
+you can reference http://wiringpi.com/reference/setup/
+
 name: setWiringPi <br/>
 parameters: none;
 
