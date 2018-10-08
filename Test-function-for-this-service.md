@@ -10,4 +10,4 @@ this function is only for test, it will make LED blinks ten times
 
 you will see the pin map table if you type gpio readall command on your terminal
 
-[](C:\Users\jhryu\Documents\2322C13356F37C1306)
+[](C:\Users\jhryu\Documents\2322C13356F37C1306.jpg)
