@@ -1,5 +1,7 @@
 Welcome to the com.webos.service.rpi.gpio wiki!!
 
+This service provide wrapped wiringPi functions for WebOS applications.
+
 For the test of this service with LED
 
 on your terminal write down like bellow
