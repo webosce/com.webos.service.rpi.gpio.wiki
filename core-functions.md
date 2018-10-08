@@ -2,37 +2,37 @@ This page references wiringPi library core functions for WebOS
 
 you can reference http://wiringpi.com/reference/core-functions/
 
-name: setPinMode <br/>
+name: PinMode<br/>
 parameters: int PinNum, int pinMode
 
-i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/setPinMode '{"pinNum": 19, "pinMode" : 1}'
+i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/PinMode'{"pinNum": 19, "pinMode" : 1}'
 
-name: digitWrite <br/>
+name: digialtWrite<br/>
 parameters: int pinNum, int pinValue
 
-i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/digitWrite '{"pinNum": 19, "pinValue" : 0}'
+i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/digialtWrite'{"pinNum": 19, "pinValue" : 0}'
 
-name: setPullUpDnControl <br/>
+name: PullUpDnControl<br/>
 parameters: int pinNum, int pinPud
 
-i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/setPullUpDnControl '{"pinNum": 19, "pinPud" : 1}'
+i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/PullUpDnControl'{"pinNum": 19, "pinPud" : 1}'
 
-name: writePwm <br/>
+name: pwmWrite<br/>
 parameters: int pinNum, int Pwm
 
-i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/writePwm '{"pinNum": 19, "pinPwm" : 0}'
+i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/pwmWrite'{"pinNum": 19, "pinPwm" : 0}'
 
-name: digitRead <br/>
+name: digitalRead<br/>
 parameters: int pinNum
 
-i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/digitRead'{"pinNum": 19}'
+i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/digitalRead'{"pinNum": 19}'
 
-name: analRead <br/>
+name: analogRead<br/>
 parameters: int pinNum
 
-i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/analRead '{"pinNum": 19}'
+i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/analogRead'{"pinNum": 19}'
 
-name: analWrite <br/>
+name: analogWrite <br/>
 parameters: int pinNum, int pinValue
 
-i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/analWrite'{"pinNum": 19, "pinValue" : 1}'
+i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/analogWrite'{"pinNum": 19, "pinValue" : 1}'
