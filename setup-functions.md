@@ -2,17 +2,17 @@ This page references setup functions
 
 you can reference http://wiringpi.com/reference/setup/
 
-name: WiringPiSetup<br/>
+name: wiringPiSetup<br/>
 parameters: none;
 
-i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/WiringPiSetup'{}'
+i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/wiringPiSetup'{}'
 
-name: WiringPiSetupPhys<br/>
+name: wiringPiSetupPhys<br/>
 parameters: none;
 
-i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/WiringPiSetupPhys'{}'
+i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/wiringPiSetupPhys'{}'
 
-name: WiringPiSetupSys<br/>
+name: wiringPiSetupSys<br/>
 parameters: none;
 
-i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/WiringPiSetupSys'{}'
+i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/wiringPiSetupSys'{}'
