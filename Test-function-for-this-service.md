@@ -1,5 +1,9 @@
 Welcome to the com.webos.service.rpi.gpio wiki!!
 
+to start type the command
+
+linux$ systemctl start com.webos.service.rpi.gpio
+
 This service provide wrapped wiringPi functions for WebOS applications.
 
 For the test of this service with LED
