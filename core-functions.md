@@ -3,7 +3,7 @@ This page references wiringPi library core functions for WebOS
 you can reference http://wiringpi.com/reference/core-functions/
 
 name: pinMode<br/>
-parameters: int PinNum, int pinMode
+parameters: int pinNum, int pinMode
 
 i.e) luna-send -n 1 -f luna://com.webos.service.rpi.gpio/pinMode'{"pinNum": 19, "pinMode" : 1}'
 
