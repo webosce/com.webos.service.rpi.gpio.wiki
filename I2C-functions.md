@@ -1,6 +1,6 @@
 This page references wiringPi library I2C functions for WebOS
 
-you can also reference http://wiringpi.com/reference/i2c-library/
+you need to check out http://wiringpi.com/reference/i2c-library/ to set baud before using this functions
 
 name : wiringPiI2CSetup <br/>
 parameters : int devId
