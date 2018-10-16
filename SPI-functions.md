@@ -1,6 +1,6 @@
 This page references SPI functions for SPI communication
 
-you can reference http://wiringpi.com/reference/spi-library/
+you need to check out http://wiringpi.com/reference/spi-library/
 
 name : wiringPiSPISetup <br/>
 parameters : int channel, int speed
