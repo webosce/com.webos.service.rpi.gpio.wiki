@@ -16,5 +16,5 @@ this function is only for test, it will make LED blinks ten times
 
 you will see the pin map table if you type gpio readall command on your terminal
 
-**NOTE**
+**NOTE** <br/>
 some functions have return value that wiringpi provide. in this case you can use piReturn from json message.
